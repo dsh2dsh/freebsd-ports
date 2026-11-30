@@ -1,5 +1,6 @@
 bin/ChiPass
 bin/ChiPass-cli
+bin/ChiPass-cr-recovery
 %%BROWSER%%bin/ChiPass-proxy
 share/applications/org.chipass.ChiPass.desktop
 %%DATADIR%%/docs/GettingStarted.html
@@ -15,7 +16,6 @@ share/icons/hicolor/scalable/apps/org.chipass.ChiPass-chipass-monochrome-light-l
 share/icons/hicolor/scalable/apps/org.chipass.ChiPass-chipass-monochrome-light.svg
 share/icons/hicolor/scalable/apps/org.chipass.ChiPass-chipass-unlocked.svg
 share/icons/hicolor/scalable/apps/org.chipass.ChiPass-chipass.svg
-share/icons/hicolor/scalable/mimetypes/org.chipass.ChiPass-application-x-chipass.svg
+share/icons/hicolor/scalable/mimetypes/org.chipass.ChiPass-kdbx.svg
 share/metainfo/org.chipass.ChiPass.metainfo.xml
-share/mime/packages/org.chipass.ChiPass-application-x-chipass.xml
-@dir %%DATADIR%%/man/man1
+share/mime/packages/org.chipass.ChiPass-types.xml
