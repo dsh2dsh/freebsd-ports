@@ -68,10 +68,4 @@ SSHAGENT_CMAKE_BOOL=	CHIPASS_WITH_SSHAGENT
 YUBIKEY_LIB_DEPENDS=	libpcsclite.so:devel/pcsc-lite
 YUBIKEY_CMAKE_BOOL=	CHIPASS_WITH_YUBIKEY
 
-post-stage:
-.for f in ChiPass.1 ChiPass-cli.1
-	${MV} ${STAGEDIR}${PREFIX}/share/${PORTNAME}/man/man1/${f} \
-		${STAGEDIR}${PREFIX}/share/man/man1/${f}
-.endfor
-
 .include <bsd.port.mk>
