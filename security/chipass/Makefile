@@ -1,5 +1,5 @@
 PORTNAME=	ChiPass
-DISTVERSION=	2026.11.1
+DISTVERSION=	2026.11.2
 CATEGORIES=	security
 MASTER_SITES=	https://codeberg.org/ChiPass/ChiPass/releases/download/v${DISTVERSION}/
 DISTFILES=	${DISTNAME}-source${EXTRACT_SUFX}
