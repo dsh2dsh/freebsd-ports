@@ -10,7 +10,8 @@ WWW=		https://martchus.github.io/syncthingtray/
 LICENSE=	GPLv2
 LICENSE_FILE=	${WRKDIR}/syncthingtray/LICENSE
 
-BUILD_DEPENDS=	p5-YAML-LibYAML>0:textproc/p5-YAML-LibYAML
+BUILD_DEPENDS=	p5-YAML-LibYAML>0:textproc/p5-YAML-LibYAML \
+		vulkan-headers>0:graphics/vulkan-headers
 LIB_DEPENDS=	libboost_iostreams.so:devel/boost-libs
 
 USES=		cmake:insource compiler:c++20-lang gl iconv perl5 qt:6 xorg
