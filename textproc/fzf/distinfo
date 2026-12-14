@@ -1,5 +1,5 @@
-TIMESTAMP = 1794067970
-SHA256 (go/textproc_fzf/junegunn-fzf-v0.75.0_GH0/go.mod) = 5b5ca4b57c52be23bf81e1f89b5baac602c28af4e251d849ae69fc2540125180
-SIZE (go/textproc_fzf/junegunn-fzf-v0.75.0_GH0/go.mod) = 529
-SHA256 (go/textproc_fzf/junegunn-fzf-v0.75.0_GH0/junegunn-fzf-v0.75.0_GH0.tar.gz) = 165f6e0c1b9ba082346233681e3f1d1374e37f9fd3c1d7b6dfe09659ab893faa
-SIZE (go/textproc_fzf/junegunn-fzf-v0.75.0_GH0/junegunn-fzf-v0.75.0_GH0.tar.gz) = 501079
+TIMESTAMP = 1797263134
+SHA256 (go/textproc_fzf/junegunn-fzf-v0.76.0_GH0/go.mod) = 690fb79b8c4d7abf9b10efd551283c5d6867146ad92334f18551eb3eed5cd61f
+SIZE (go/textproc_fzf/junegunn-fzf-v0.76.0_GH0/go.mod) = 517
+SHA256 (go/textproc_fzf/junegunn-fzf-v0.76.0_GH0/junegunn-fzf-v0.76.0_GH0.tar.gz) = 9e2d0314b6c580c56a64c23cafa652a61df43ca6682b8dcdc8f03187f452a811
+SIZE (go/textproc_fzf/junegunn-fzf-v0.76.0_GH0/junegunn-fzf-v0.76.0_GH0.tar.gz) = 517298
