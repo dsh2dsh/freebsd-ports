@@ -1,5 +1,5 @@
-TIMESTAMP = 1797872887
-SHA256 (go/www_miniflux-dsh2dsh/dsh2dsh-miniflux-v2.4.5-308-ge7f7546c_GH0/go.mod) = 8407851514c88fc986b469f35e734c0072bb91ba15c6dddc38459eff2a989446
-SIZE (go/www_miniflux-dsh2dsh/dsh2dsh-miniflux-v2.4.5-308-ge7f7546c_GH0/go.mod) = 2589
-SHA256 (go/www_miniflux-dsh2dsh/dsh2dsh-miniflux-v2.4.5-308-ge7f7546c_GH0/dsh2dsh-miniflux-v2.4.5-308-ge7f7546c_GH0.tar.gz) = 1e0e003e7950efd93ce7bd69c2ff7b6725d51a237025e72e88893beb9c86ddab
-SIZE (go/www_miniflux-dsh2dsh/dsh2dsh-miniflux-v2.4.5-308-ge7f7546c_GH0/dsh2dsh-miniflux-v2.4.5-308-ge7f7546c_GH0.tar.gz) = 1543138
+TIMESTAMP = 1797958781
+SHA256 (go/www_miniflux-dsh2dsh/dsh2dsh-miniflux-v2.4.5-313-g2b460328_GH0/go.mod) = 8407851514c88fc986b469f35e734c0072bb91ba15c6dddc38459eff2a989446
+SIZE (go/www_miniflux-dsh2dsh/dsh2dsh-miniflux-v2.4.5-313-g2b460328_GH0/go.mod) = 2589
+SHA256 (go/www_miniflux-dsh2dsh/dsh2dsh-miniflux-v2.4.5-313-g2b460328_GH0/dsh2dsh-miniflux-v2.4.5-313-g2b460328_GH0.tar.gz) = f01b4950cdca34bac403d11757aa8f3d979db306e765233bdab647b263f458d5
+SIZE (go/www_miniflux-dsh2dsh/dsh2dsh-miniflux-v2.4.5-313-g2b460328_GH0/dsh2dsh-miniflux-v2.4.5-313-g2b460328_GH0.tar.gz) = 1543213
